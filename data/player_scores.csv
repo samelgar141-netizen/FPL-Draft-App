@@ -59,3 +59,78 @@ team_id,entry_name,player_first_name,player_last_name,gw,number,position,total_p
 252267,Jeeves,James,Reeves,4,464,11.0,2.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
 252267,Jeeves,James,Reeves,4,630,15.0,0.0,no,Taylor,Harwood-Bellis,Harwood-Bellis,2,2,benched,Taylor Harwood-Bellis,4.5
 252267,Jeeves,James,Reeves,4,631,13.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,benched,Ibrahim Mbaye,6.0
+252267,Jeeves,James,Reeves,5,1,1.0,1.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
+252267,Jeeves,James,Reeves,5,4,2.0,1.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
+252267,Jeeves,James,Reeves,5,31,4.0,1.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.5
+252267,Jeeves,James,Reeves,5,229,3.0,14.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.1
+252267,Jeeves,James,Reeves,5,250,12.0,3.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
+252267,Jeeves,James,Reeves,5,367,6.0,3.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.2
+252267,Jeeves,James,Reeves,5,399,5.0,8.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.8
+252267,Jeeves,James,Reeves,5,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
+252267,Jeeves,James,Reeves,5,403,8.0,2.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
+252267,Jeeves,James,Reeves,5,429,9.0,2.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
+252267,Jeeves,James,Reeves,5,439,13.0,0.0,no,Benjamin,Sesko,Šeško,4,16,benched,Benjamin Sesko,7.0
+252267,Jeeves,James,Reeves,5,464,10.0,0.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
+252267,Jeeves,James,Reeves,5,502,14.0,4.0,yes,Andrew,Robertson,Robertson,2,19,benched,Andrew Robertson,4.4
+252267,Jeeves,James,Reeves,5,630,15.0,0.0,no,Taylor,Harwood-Bellis,Harwood-Bellis,2,2,benched,Taylor Harwood-Bellis,4.5
+252267,Jeeves,James,Reeves,5,631,7.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
+252267,Jeeves,James,Reeves,6,1,1.0,3.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
+252267,Jeeves,James,Reeves,6,4,2.0,2.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
+252267,Jeeves,James,Reeves,6,31,5.0,4.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
+252267,Jeeves,James,Reeves,6,229,3.0,3.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
+252267,Jeeves,James,Reeves,6,250,12.0,2.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
+252267,Jeeves,James,Reeves,6,367,15.0,0.0,no,Cody,Gakpo,Gakpo,3,14,benched,Cody Gakpo,7.2
+252267,Jeeves,James,Reeves,6,399,7.0,10.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.8
+252267,Jeeves,James,Reeves,6,401,11.0,1.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
+252267,Jeeves,James,Reeves,6,403,9.0,2.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
+252267,Jeeves,James,Reeves,6,429,6.0,1.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,6.9
+252267,Jeeves,James,Reeves,6,439,14.0,0.0,no,Benjamin,Sesko,Šeško,4,16,benched,Benjamin Sesko,7.0
+252267,Jeeves,James,Reeves,6,464,10.0,2.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
+252267,Jeeves,James,Reeves,6,502,13.0,0.0,no,Andrew,Robertson,Robertson,2,19,benched,Andrew Robertson,4.4
+252267,Jeeves,James,Reeves,6,596,4.0,1.0,yes,Matteo,Ruggeri,Ruggeri,2,2,played,Matteo Ruggeri,4.5
+252267,Jeeves,James,Reeves,6,631,8.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
+252267,Jeeves,James,Reeves,7,1,1.0,9.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
+252267,Jeeves,James,Reeves,7,4,2.0,8.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,7.9
+252267,Jeeves,James,Reeves,7,31,5.0,9.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
+252267,Jeeves,James,Reeves,7,125,9.0,1.0,yes,Georginio,Rutter,Georginio,4,5,played,Georginio Rutter,5.3
+252267,Jeeves,James,Reeves,7,144,4.0,0.0,no,Malo,Gusto,Gusto,2,6,played,Malo Gusto,4.9
+252267,Jeeves,James,Reeves,7,229,3.0,0.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
+252267,Jeeves,James,Reeves,7,250,12.0,6.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
+252267,Jeeves,James,Reeves,7,367,15.0,0.0,no,Cody,Gakpo,Gakpo,3,14,benched,Cody Gakpo,7.1
+252267,Jeeves,James,Reeves,7,399,7.0,0.0,no,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.9
+252267,Jeeves,James,Reeves,7,401,11.0,9.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
+252267,Jeeves,James,Reeves,7,403,8.0,0.0,no,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
+252267,Jeeves,James,Reeves,7,429,13.0,0.0,no,Marcus,Rashford,Rashford,3,16,benched,Marcus Rashford,6.9
+252267,Jeeves,James,Reeves,7,464,10.0,1.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
+252267,Jeeves,James,Reeves,7,506,14.0,0.0,no,Destiny,Udogie,Udogie,2,19,benched,Destiny Udogie,4.4
+252267,Jeeves,James,Reeves,7,631,6.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
+252267,Jeeves,James,Reeves,8,1,1.0,7.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
+252267,Jeeves,James,Reeves,8,4,2.0,17.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,7.9
+252267,Jeeves,James,Reeves,8,31,4.0,14.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
+252267,Jeeves,James,Reeves,8,144,15.0,0.0,no,Malo,Gusto,Gusto,2,6,benched,Malo Gusto,4.9
+252267,Jeeves,James,Reeves,8,194,9.0,2.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
+252267,Jeeves,James,Reeves,8,229,3.0,2.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
+252267,Jeeves,James,Reeves,8,250,12.0,8.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
+252267,Jeeves,James,Reeves,8,367,6.0,3.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.1
+252267,Jeeves,James,Reeves,8,399,5.0,0.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,8.0
+252267,Jeeves,James,Reeves,8,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
+252267,Jeeves,James,Reeves,8,431,7.0,2.0,yes,Amad,Diallo,Amad,3,16,played,Amad Diallo,5.7
+252267,Jeeves,James,Reeves,8,464,10.0,1.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.1
+252267,Jeeves,James,Reeves,8,483,8.0,2.0,yes,Dan,Ndoye,Ndoye,3,18,played,Dan Ndoye,5.5
+252267,Jeeves,James,Reeves,8,506,14.0,0.0,no,Destiny,Udogie,Udogie,2,19,benched,Destiny Udogie,4.4
+252267,Jeeves,James,Reeves,8,631,13.0,4.0,yes,Ibrahim,Mbaye,Mbaye,3,2,benched,Ibrahim Mbaye,6.0
+252267,Jeeves,James,Reeves,9,1,1.0,5.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.2
+252267,Jeeves,James,Reeves,9,4,2.0,6.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
+252267,Jeeves,James,Reeves,9,31,5.0,10.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.7
+252267,Jeeves,James,Reeves,9,78,13.0,4.0,yes,Junior,Kroupi,Kroupi.Jr,3,3,benched,Junior Kroupi,7.3
+252267,Jeeves,James,Reeves,9,149,3.0,6.0,yes,Levi,Samuels Colwill,Colwill,2,6,played,Levi Samuels Colwill,4.8
+252267,Jeeves,James,Reeves,9,194,10.0,1.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
+252267,Jeeves,James,Reeves,9,229,15.0,6.0,yes,James,Tarkowski,Tarkowski,2,9,benched,James Tarkowski,6.2
+252267,Jeeves,James,Reeves,9,250,12.0,2.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
+252267,Jeeves,James,Reeves,9,367,6.0,2.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.1
+252267,Jeeves,James,Reeves,9,399,7.0,1.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,8.0
+252267,Jeeves,James,Reeves,9,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
+252267,Jeeves,James,Reeves,9,464,14.0,1.0,yes,Yoane,Wissa,Wissa,4,17,benched,Yoane Wissa,6.0
+252267,Jeeves,James,Reeves,9,502,4.0,8.0,yes,Andrew,Robertson,Robertson,2,19,played,Andrew Robertson,4.3
+252267,Jeeves,James,Reeves,9,512,8.0,7.0,yes,Mohammed,Kudus,Kudus,3,19,played,Mohammed Kudus,6.5
+252267,Jeeves,James,Reeves,9,631,9.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
