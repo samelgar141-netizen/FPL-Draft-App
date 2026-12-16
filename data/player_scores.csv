@@ -1,136 +1,646 @@
 team_id,entry_name,player_first_name,player_last_name,gw,number,position,total_points,minutes_played,first_name,second_name,web_name,element_type,team,status,Player Name,Price
-252267,Jeeves,James,Reeves,1,1,1.0,6.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
-252267,Jeeves,James,Reeves,1,4,2.0,5.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,1,9,5.0,1.0,yes,Piero,Hincapié,Hincapie,2,1,played,Piero Hincapié,5.5
-252267,Jeeves,James,Reeves,1,31,15.0,0.0,no,Ezri,Konsa Ngoyo,Konsa,2,1,benched,Ezri Konsa Ngoyo,4.5
-252267,Jeeves,James,Reeves,1,160,8.0,1.0,yes,Alejandro,Garnacho Ferreyra,Garnacho,3,2,played,Alejandro Garnacho Ferreyra,6.0
-252267,Jeeves,James,Reeves,1,229,3.0,6.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.0
-252267,Jeeves,James,Reeves,1,250,12.0,2.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,1,357,4.0,0.0,yes,Jeremie,Frimpong,Frimpong,2,14,played,Jeremie Frimpong,5.5
-252267,Jeeves,James,Reeves,1,367,7.0,12.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.0
-252267,Jeeves,James,Reeves,1,399,6.0,8.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.5
-252267,Jeeves,James,Reeves,1,401,14.0,0.0,no,Omar,Marmoush,Marmoush,4,19,benched,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,1,403,13.0,0.0,no,Sávio,Moreira de Oliveira,Sávio,3,19,benched,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,1,429,9.0,1.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
-252267,Jeeves,James,Reeves,1,439,10.0,1.0,yes,Benjamin,Sesko,Šeško,4,16,played,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,1,464,11.0,4.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.0
-252267,Jeeves,James,Reeves,2,1,1.0,6.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
-252267,Jeeves,James,Reeves,2,4,2.0,8.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,2,9,15.0,0.0,no,Piero,Hincapié,Hincapie,2,1,benched,Piero Hincapié,5.4
-252267,Jeeves,James,Reeves,2,31,5.0,1.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.5
-252267,Jeeves,James,Reeves,2,160,14.0,1.0,yes,Alejandro,Garnacho Ferreyra,Garnacho,3,2,benched,Alejandro Garnacho Ferreyra,6.0
-252267,Jeeves,James,Reeves,2,229,3.0,12.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.0
-252267,Jeeves,James,Reeves,2,250,12.0,3.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,2,357,4.0,1.0,yes,Jeremie,Frimpong,Frimpong,2,14,played,Jeremie Frimpong,5.5
-252267,Jeeves,James,Reeves,2,367,7.0,5.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.0
-252267,Jeeves,James,Reeves,2,399,6.0,14.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.5
-252267,Jeeves,James,Reeves,2,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,2,403,13.0,0.0,no,Sávio,Moreira de Oliveira,Sávio,3,19,benched,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,2,429,8.0,2.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
-252267,Jeeves,James,Reeves,2,439,9.0,1.0,yes,Benjamin,Sesko,Šeško,4,16,played,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,2,464,10.0,8.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.0
-252267,Jeeves,James,Reeves,3,1,1.0,3.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
-252267,Jeeves,James,Reeves,3,4,2.0,2.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,3,31,4.0,4.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.4
-252267,Jeeves,James,Reeves,3,229,3.0,3.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.0
-252267,Jeeves,James,Reeves,3,250,12.0,1.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,3,357,13.0,0.0,no,Jeremie,Frimpong,Frimpong,2,14,benched,Jeremie Frimpong,5.5
-252267,Jeeves,James,Reeves,3,367,7.0,11.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.1
-252267,Jeeves,James,Reeves,3,399,6.0,3.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.7
-252267,Jeeves,James,Reeves,3,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,3,403,5.0,3.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,3,429,8.0,3.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
-252267,Jeeves,James,Reeves,3,439,9.0,5.0,yes,Benjamin,Sesko,Šeško,4,16,played,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,3,464,10.0,1.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.1
-252267,Jeeves,James,Reeves,3,630,14.0,0.0,no,Taylor,Harwood-Bellis,Harwood-Bellis,2,2,benched,Taylor Harwood-Bellis,4.5
-252267,Jeeves,James,Reeves,3,631,15.0,0.0,no,Ibrahim,Mbaye,Mbaye,3,2,benched,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,4,1,1.0,14.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
-252267,Jeeves,James,Reeves,4,4,2.0,9.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,4,31,4.0,6.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.5
-252267,Jeeves,James,Reeves,4,229,14.0,8.0,yes,James,Tarkowski,Tarkowski,2,9,benched,James Tarkowski,6.0
-252267,Jeeves,James,Reeves,4,250,12.0,9.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,4,357,3.0,1.0,yes,Jeremie,Frimpong,Frimpong,2,14,played,Jeremie Frimpong,5.4
-252267,Jeeves,James,Reeves,4,367,5.0,1.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.2
-252267,Jeeves,James,Reeves,4,399,6.0,1.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.8
-252267,Jeeves,James,Reeves,4,401,9.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,4,403,7.0,3.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,4,429,8.0,2.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
-252267,Jeeves,James,Reeves,4,439,10.0,1.0,yes,Benjamin,Sesko,Šeško,4,16,played,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,4,464,11.0,2.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
-252267,Jeeves,James,Reeves,4,630,15.0,0.0,no,Taylor,Harwood-Bellis,Harwood-Bellis,2,2,benched,Taylor Harwood-Bellis,4.5
-252267,Jeeves,James,Reeves,4,631,13.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,benched,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,5,1,1.0,1.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.0
-252267,Jeeves,James,Reeves,5,4,2.0,1.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,5,31,4.0,1.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.5
-252267,Jeeves,James,Reeves,5,229,3.0,14.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.1
-252267,Jeeves,James,Reeves,5,250,12.0,3.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,5,367,6.0,3.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.2
-252267,Jeeves,James,Reeves,5,399,5.0,8.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.8
-252267,Jeeves,James,Reeves,5,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,5,403,8.0,2.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,5,429,9.0,2.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,7.0
-252267,Jeeves,James,Reeves,5,439,13.0,0.0,no,Benjamin,Sesko,Šeško,4,16,benched,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,5,464,10.0,0.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
-252267,Jeeves,James,Reeves,5,502,14.0,4.0,yes,Andrew,Robertson,Robertson,2,19,benched,Andrew Robertson,4.4
-252267,Jeeves,James,Reeves,5,630,15.0,0.0,no,Taylor,Harwood-Bellis,Harwood-Bellis,2,2,benched,Taylor Harwood-Bellis,4.5
-252267,Jeeves,James,Reeves,5,631,7.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,6,1,1.0,3.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
-252267,Jeeves,James,Reeves,6,4,2.0,2.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,6,31,5.0,4.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
-252267,Jeeves,James,Reeves,6,229,3.0,3.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
-252267,Jeeves,James,Reeves,6,250,12.0,2.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,6,367,15.0,0.0,no,Cody,Gakpo,Gakpo,3,14,benched,Cody Gakpo,7.2
-252267,Jeeves,James,Reeves,6,399,7.0,10.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.8
-252267,Jeeves,James,Reeves,6,401,11.0,1.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,6,403,9.0,2.0,yes,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,6,429,6.0,1.0,yes,Marcus,Rashford,Rashford,3,16,played,Marcus Rashford,6.9
-252267,Jeeves,James,Reeves,6,439,14.0,0.0,no,Benjamin,Sesko,Šeško,4,16,benched,Benjamin Sesko,7.0
-252267,Jeeves,James,Reeves,6,464,10.0,2.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
-252267,Jeeves,James,Reeves,6,502,13.0,0.0,no,Andrew,Robertson,Robertson,2,19,benched,Andrew Robertson,4.4
-252267,Jeeves,James,Reeves,6,596,4.0,1.0,yes,Matteo,Ruggeri,Ruggeri,2,2,played,Matteo Ruggeri,4.5
-252267,Jeeves,James,Reeves,6,631,8.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,7,1,1.0,9.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
-252267,Jeeves,James,Reeves,7,4,2.0,8.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,7.9
-252267,Jeeves,James,Reeves,7,31,5.0,9.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
-252267,Jeeves,James,Reeves,7,125,9.0,1.0,yes,Georginio,Rutter,Georginio,4,5,played,Georginio Rutter,5.3
-252267,Jeeves,James,Reeves,7,144,4.0,0.0,no,Malo,Gusto,Gusto,2,6,played,Malo Gusto,4.9
-252267,Jeeves,James,Reeves,7,229,3.0,0.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
-252267,Jeeves,James,Reeves,7,250,12.0,6.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,7,367,15.0,0.0,no,Cody,Gakpo,Gakpo,3,14,benched,Cody Gakpo,7.1
-252267,Jeeves,James,Reeves,7,399,7.0,0.0,no,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,7.9
-252267,Jeeves,James,Reeves,7,401,11.0,9.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,7,403,8.0,0.0,no,Sávio,Moreira de Oliveira,Sávio,3,19,played,Sávio Moreira de Oliveira,6.5
-252267,Jeeves,James,Reeves,7,429,13.0,0.0,no,Marcus,Rashford,Rashford,3,16,benched,Marcus Rashford,6.9
-252267,Jeeves,James,Reeves,7,464,10.0,1.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.2
-252267,Jeeves,James,Reeves,7,506,14.0,0.0,no,Destiny,Udogie,Udogie,2,19,benched,Destiny Udogie,4.4
-252267,Jeeves,James,Reeves,7,631,6.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,8,1,1.0,7.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.1
-252267,Jeeves,James,Reeves,8,4,2.0,17.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,7.9
-252267,Jeeves,James,Reeves,8,31,4.0,14.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.6
-252267,Jeeves,James,Reeves,8,144,15.0,0.0,no,Malo,Gusto,Gusto,2,6,benched,Malo Gusto,4.9
-252267,Jeeves,James,Reeves,8,194,9.0,2.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
-252267,Jeeves,James,Reeves,8,229,3.0,2.0,yes,James,Tarkowski,Tarkowski,2,9,played,James Tarkowski,6.2
-252267,Jeeves,James,Reeves,8,250,12.0,8.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,8,367,6.0,3.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.1
-252267,Jeeves,James,Reeves,8,399,5.0,0.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,8.0
-252267,Jeeves,James,Reeves,8,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,8,431,7.0,2.0,yes,Amad,Diallo,Amad,3,16,played,Amad Diallo,5.7
-252267,Jeeves,James,Reeves,8,464,10.0,1.0,yes,Yoane,Wissa,Wissa,4,17,played,Yoane Wissa,6.1
-252267,Jeeves,James,Reeves,8,483,8.0,2.0,yes,Dan,Ndoye,Ndoye,3,18,played,Dan Ndoye,5.5
-252267,Jeeves,James,Reeves,8,506,14.0,0.0,no,Destiny,Udogie,Udogie,2,19,benched,Destiny Udogie,4.4
-252267,Jeeves,James,Reeves,8,631,13.0,4.0,yes,Ibrahim,Mbaye,Mbaye,3,2,benched,Ibrahim Mbaye,6.0
-252267,Jeeves,James,Reeves,9,1,1.0,5.0,yes,David,Raya Martín,Raya,1,1,played,David Raya Martín,6.2
-252267,Jeeves,James,Reeves,9,4,2.0,6.0,yes,Gabriel,dos Santos Magalhães,Gabriel,2,1,played,Gabriel dos Santos Magalhães,8.0
-252267,Jeeves,James,Reeves,9,31,5.0,10.0,yes,Ezri,Konsa Ngoyo,Konsa,2,1,played,Ezri Konsa Ngoyo,4.7
-252267,Jeeves,James,Reeves,9,78,13.0,4.0,yes,Junior,Kroupi,Kroupi.Jr,3,3,benched,Junior Kroupi,7.3
-252267,Jeeves,James,Reeves,9,149,3.0,6.0,yes,Levi,Samuels Colwill,Colwill,2,6,played,Levi Samuels Colwill,4.8
-252267,Jeeves,James,Reeves,9,194,10.0,1.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
-252267,Jeeves,James,Reeves,9,229,15.0,6.0,yes,James,Tarkowski,Tarkowski,2,9,benched,James Tarkowski,6.2
-252267,Jeeves,James,Reeves,9,250,12.0,2.0,yes,Bernd,Leno,Leno,1,10,benched,Bernd Leno,4.5
-252267,Jeeves,James,Reeves,9,367,6.0,2.0,yes,Cody,Gakpo,Gakpo,3,14,played,Cody Gakpo,7.1
-252267,Jeeves,James,Reeves,9,399,7.0,1.0,yes,Rayan,Cherki,Cherki,3,15,played,Rayan Cherki,8.0
-252267,Jeeves,James,Reeves,9,401,11.0,2.0,yes,Omar,Marmoush,Marmoush,4,19,played,Omar Marmoush,7.0
-252267,Jeeves,James,Reeves,9,464,14.0,1.0,yes,Yoane,Wissa,Wissa,4,17,benched,Yoane Wissa,6.0
-252267,Jeeves,James,Reeves,9,502,4.0,8.0,yes,Andrew,Robertson,Robertson,2,19,played,Andrew Robertson,4.3
-252267,Jeeves,James,Reeves,9,512,8.0,7.0,yes,Mohammed,Kudus,Kudus,3,19,played,Mohammed Kudus,6.5
-252267,Jeeves,James,Reeves,9,631,9.0,1.0,yes,Ibrahim,Mbaye,Mbaye,3,2,played,Ibrahim Mbaye,6.0
+252349,Blaine,Blaine,Guiney,1,5,13.0,0.0,no,Jurriën,Timber,J.Timber,2,1,benched,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,1,12,6.0,9.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,1,13,6.0,3.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,1,15,6.0,11.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.5
+252259,Brumtown bandits,louis,Doherty,1,25,10.0,0.0,no,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.5
+252259,Brumtown bandits,louis,Doherty,1,53,14.0,0.0,no,Johan,Manzambi,Manzambi,3,2,benched,Johan Manzambi,6.0
+252349,Blaine,Blaine,Guiney,1,57,12.0,2.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,1,61,4.0,1.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.5
+252349,Blaine,Blaine,Guiney,1,94,8.0,3.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.0
+252259,Brumtown bandits,louis,Doherty,1,113,15.0,0.0,no,Ferdi,Kadıoğlu,F.Kadıoğlu,2,5,benched,Ferdi Kadıoğlu,4.5
+252349,Blaine,Blaine,Guiney,1,114,3.0,6.0,yes,Olivier,Boscagli,Boscagli,2,5,played,Olivier Boscagli,4.5
+252259,Brumtown bandits,louis,Doherty,1,115,5.0,17.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,4.5
+252259,Brumtown bandits,louis,Doherty,1,155,7.0,1.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,7.0
+252259,Brumtown bandits,louis,Doherty,1,162,8.0,2.0,yes,Andrey,Nascimento dos Santos,Andrey Santos,3,16,played,Andrey Nascimento dos Santos,5.0
+252349,Blaine,Blaine,Guiney,1,165,10.0,11.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.5
+252349,Blaine,Blaine,Guiney,1,194,15.0,2.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,benched,Brandon Thomas-Asante,5.0
+252259,Brumtown bandits,louis,Doherty,1,198,12.0,2.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,5.0
+252264,Jack Busst,Jack,Busst,1,204,2.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252264,Jack Busst,Jack,Busst,1,208,8.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,played,Ismaïla Sarr,6.5
+252259,Brumtown bandits,louis,Doherty,1,211,9.0,1.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,1,222,11.0,1.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,1,237,7.0,9.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,6.0
+252264,Jack Busst,Jack,Busst,1,249,11.0,8.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.5
+252349,Blaine,Blaine,Guiney,1,332,14.0,10.0,yes,James,Justin,Justin,2,13,benched,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,1,347,13.0,0.0,no,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.5
+252349,Blaine,Blaine,Guiney,1,356,2.0,2.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,1,362,4.0,1.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252349,Blaine,Blaine,Guiney,1,371,9.0,5.0,yes,Ryan,Gravenberch,Gravenberch,3,14,played,Ryan Gravenberch,6.0
+252259,Brumtown bandits,louis,Doherty,1,384,1.0,3.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,1,388,2.0,10.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,1,389,3.0,1.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,6.0
+252349,Blaine,Blaine,Guiney,1,390,4.0,2.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,1,398,7.0,1.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,7.0
+252264,Jack Busst,Jack,Busst,1,400,15.0,0.0,no,Jérémy,Doku,Doku,3,15,benched,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,1,427,5.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,8.0
+252259,Brumtown bandits,louis,Doherty,1,463,11.0,0.0,no,Nick,Woltemade,Woltemade,4,17,played,Nick Woltemade,6.0
+252264,Jack Busst,Jack,Busst,1,467,1.0,2.0,yes,Matz,Sels,Sels,1,18,played,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,1,469,3.0,2.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,1,480,5.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,8.0
+252264,Jack Busst,Jack,Busst,1,490,10.0,1.0,yes,Chris,Wood,Wood,4,18,played,Chris Wood,6.0
+252349,Blaine,Blaine,Guiney,1,496,1.0,2.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,1,499,13.0,0.0,no,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.5
+252264,Jack Busst,Jack,Busst,1,526,9.0,1.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,6.0
+252264,Jack Busst,Jack,Busst,1,566,12.0,1.0,yes,Lukás,Hornícek,Horníček,1,17,benched,António João Pereira de Albuquerque Tavares da Silva,5.0
+252264,Jack Busst,Jack,Busst,1,581,14.0,0.0,no,Ousmane,Diomande,Diomande,2,18,benched,Ousmane Diomande,5.5
+252349,Blaine,Blaine,Guiney,2,5,13.0,0.0,no,Jurriën,Timber,J.Timber,2,1,benched,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,2,12,7.0,11.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,2,13,7.0,5.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,2,15,7.0,3.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.6
+252259,Brumtown bandits,louis,Doherty,2,25,15.0,0.0,no,Viktor,Gyökeres,Gyökeres,4,1,benched,Viktor Gyökeres,7.4
+252259,Brumtown bandits,louis,Doherty,2,53,14.0,0.0,no,Johan,Manzambi,Manzambi,3,2,benched,Johan Manzambi,6.0
+252349,Blaine,Blaine,Guiney,2,57,12.0,3.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,2,61,4.0,4.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.5
+252349,Blaine,Blaine,Guiney,2,94,9.0,10.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.0
+252259,Brumtown bandits,louis,Doherty,2,113,6.0,0.0,yes,Ferdi,Kadıoğlu,F.Kadıoğlu,2,5,played,Ferdi Kadıoğlu,4.5
+252259,Brumtown bandits,louis,Doherty,2,115,5.0,0.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,4.6
+252349,Blaine,Blaine,Guiney,2,149,3.0,1.0,yes,Levi,Samuels Colwill,Colwill,2,6,played,Levi Samuels Colwill,5.0
+252264,Jack Busst,Jack,Busst,2,151,3.0,1.0,yes,Josh,Acheampong,Acheampong,2,6,played,Josh Acheampong,4.5
+252259,Brumtown bandits,louis,Doherty,2,155,13.0,0.0,no,Enzo,Fernández,Enzo,3,15,benched,Enzo Fernández,7.0
+252259,Brumtown bandits,louis,Doherty,2,162,8.0,1.0,yes,Andrey,Nascimento dos Santos,Andrey Santos,3,16,played,Andrey Nascimento dos Santos,5.0
+252349,Blaine,Blaine,Guiney,2,165,11.0,9.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.6
+252264,Jack Busst,Jack,Busst,2,166,10.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.5
+252349,Blaine,Blaine,Guiney,2,194,14.0,1.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,benched,Brandon Thomas-Asante,5.0
+252259,Brumtown bandits,louis,Doherty,2,198,12.0,1.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,5.0
+252264,Jack Busst,Jack,Busst,2,204,5.0,0.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252264,Jack Busst,Jack,Busst,2,208,13.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,benched,Ismaïla Sarr,6.4
+252259,Brumtown bandits,louis,Doherty,2,211,9.0,5.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,2,222,15.0,2.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,benched,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,2,237,8.0,4.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,6.0
+252264,Jack Busst,Jack,Busst,2,249,11.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.5
+252349,Blaine,Blaine,Guiney,2,332,5.0,2.0,yes,James,Justin,Justin,2,13,played,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,2,347,10.0,4.0,yes,Lukas,Nmecha,Nmecha,4,13,played,Lukas Nmecha,5.5
+252349,Blaine,Blaine,Guiney,2,356,2.0,1.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,2,362,4.0,3.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252349,Blaine,Blaine,Guiney,2,371,10.0,1.0,yes,Ryan,Gravenberch,Gravenberch,3,14,played,Ryan Gravenberch,6.0
+252259,Brumtown bandits,louis,Doherty,2,384,1.0,0.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,2,388,2.0,2.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,2,389,14.0,0.0,no,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,6.0
+252349,Blaine,Blaine,Guiney,2,390,4.0,2.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,2,398,8.0,9.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,7.0
+252264,Jack Busst,Jack,Busst,2,400,15.0,0.0,no,Jérémy,Doku,Doku,3,15,benched,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,2,427,6.0,11.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,8.0
+252259,Brumtown bandits,louis,Doherty,2,463,11.0,4.0,yes,Nick,Woltemade,Woltemade,4,17,played,Nick Woltemade,6.0
+252264,Jack Busst,Jack,Busst,2,467,12.0,1.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,2,469,3.0,6.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,2,480,6.0,13.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,8.0
+252349,Blaine,Blaine,Guiney,2,496,1.0,1.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,2,499,2.0,1.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,played,Pedro Porro Sauceda,5.5
+252264,Jack Busst,Jack,Busst,2,526,9.0,1.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,6.0
+252264,Jack Busst,Jack,Busst,2,566,1.0,7.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252349,Blaine,Blaine,Guiney,3,5,13.0,0.0,no,Jurriën,Timber,J.Timber,2,1,benched,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,3,12,7.0,2.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,3,13,6.0,5.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,3,15,6.0,10.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.6
+252259,Brumtown bandits,louis,Doherty,3,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.3
+252259,Brumtown bandits,louis,Doherty,3,53,15.0,0.0,no,Johan,Manzambi,Manzambi,3,2,benched,Johan Manzambi,5.9
+252349,Blaine,Blaine,Guiney,3,57,1.0,1.0,yes,Đorđe,Petrović,Petrović,1,3,played,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,3,61,4.0,0.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.5
+252349,Blaine,Blaine,Guiney,3,94,8.0,2.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.0
+252259,Brumtown bandits,louis,Doherty,3,115,6.0,4.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,4.7
+252264,Jack Busst,Jack,Busst,3,127,8.0,2.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252349,Blaine,Blaine,Guiney,3,149,15.0,0.0,no,Levi,Samuels Colwill,Colwill,2,6,benched,Levi Samuels Colwill,5.0
+252259,Brumtown bandits,louis,Doherty,3,155,8.0,3.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252259,Brumtown bandits,louis,Doherty,3,162,9.0,1.0,yes,Andrey,Nascimento dos Santos,Andrey Santos,3,16,played,Andrey Nascimento dos Santos,4.9
+252349,Blaine,Blaine,Guiney,3,165,11.0,1.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.7
+252264,Jack Busst,Jack,Busst,3,166,11.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.5
+252259,Brumtown bandits,louis,Doherty,3,198,12.0,2.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,5.0
+252264,Jack Busst,Jack,Busst,3,204,13.0,15.0,yes,Tyrick,Mitchell,Mitchell,2,8,benched,Tyrick Mitchell,4.5
+252259,Brumtown bandits,louis,Doherty,3,211,10.0,5.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,3,222,14.0,1.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,benched,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,3,224,10.0,4.0,yes,Eddie,Nketiah,Nketiah,4,8,played,Eddie Nketiah,5.5
+252349,Blaine,Blaine,Guiney,3,237,7.0,3.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,6.0
+252264,Jack Busst,Jack,Busst,3,249,9.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.5
+252349,Blaine,Blaine,Guiney,3,332,4.0,4.0,yes,James,Justin,Justin,2,13,played,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,3,347,13.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.5
+252349,Blaine,Blaine,Guiney,3,356,2.0,6.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,3,362,4.0,5.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252349,Blaine,Blaine,Guiney,3,371,9.0,1.0,yes,Ryan,Gravenberch,Gravenberch,3,14,played,Ryan Gravenberch,6.0
+252259,Brumtown bandits,louis,Doherty,3,384,1.0,7.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,3,388,2.0,8.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,3,389,14.0,0.0,no,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,3,390,3.0,6.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,3,398,7.0,1.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,7.0
+252264,Jack Busst,Jack,Busst,3,400,15.0,0.0,no,Jérémy,Doku,Doku,3,15,benched,Jérémy Doku,7.4
+252349,Blaine,Blaine,Guiney,3,427,5.0,8.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,8.0
+252264,Jack Busst,Jack,Busst,3,447,3.0,1.0,yes,Sven,Botman,Botman,2,17,played,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,3,467,12.0,6.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,3,469,3.0,7.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,3,480,5.0,3.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.9
+252349,Blaine,Blaine,Guiney,3,496,12.0,6.0,yes,Antonín,Kinský,Kinsky,1,19,benched,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,3,499,2.0,7.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,played,Pedro Porro Sauceda,5.5
+252264,Jack Busst,Jack,Busst,3,526,10.0,1.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.9
+252264,Jack Busst,Jack,Busst,3,566,1.0,2.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,3,582,14.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.5
+252259,Brumtown bandits,louis,Doherty,3,595,5.0,1.0,yes,Amar,Dedic,Dedić,2,17,played,Zavier Gozo,5.0
+252349,Blaine,Blaine,Guiney,4,5,3.0,1.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,4,12,7.0,8.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,4,13,6.0,6.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,4,15,7.0,3.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,4,25,15.0,0.0,no,Viktor,Gyökeres,Gyökeres,4,1,benched,Viktor Gyökeres,7.2
+252259,Brumtown bandits,louis,Doherty,4,53,10.0,1.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,5.9
+252349,Blaine,Blaine,Guiney,4,57,1.0,1.0,yes,Đorđe,Petrović,Petrović,1,3,played,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,4,61,4.0,3.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.5
+252349,Blaine,Blaine,Guiney,4,94,8.0,15.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.0
+252259,Brumtown bandits,louis,Doherty,4,115,5.0,11.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,4.8
+252264,Jack Busst,Jack,Busst,4,127,8.0,3.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,4,155,8.0,2.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252259,Brumtown bandits,louis,Doherty,4,162,13.0,0.0,no,Andrey,Nascimento dos Santos,Andrey Santos,3,16,benched,Andrey Nascimento dos Santos,4.9
+252349,Blaine,Blaine,Guiney,4,165,11.0,12.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.7
+252264,Jack Busst,Jack,Busst,4,166,10.0,0.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.5
+252259,Brumtown bandits,louis,Doherty,4,198,12.0,0.0,no,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,5.0
+252264,Jack Busst,Jack,Busst,4,204,2.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,4,208,15.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,benched,Ismaïla Sarr,6.3
+252259,Brumtown bandits,louis,Doherty,4,211,9.0,1.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,4,222,10.0,8.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,4,224,13.0,0.0,no,Eddie,Nketiah,Nketiah,4,8,benched,Eddie Nketiah,5.5
+252349,Blaine,Blaine,Guiney,4,237,9.0,1.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.9
+252264,Jack Busst,Jack,Busst,4,249,11.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.6
+252349,Blaine,Blaine,Guiney,4,332,14.0,2.0,yes,James,Justin,Justin,2,13,benched,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,4,347,11.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,played,Lukas Nmecha,5.4
+252349,Blaine,Blaine,Guiney,4,356,2.0,8.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,4,362,4.0,9.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252259,Brumtown bandits,louis,Doherty,4,384,1.0,7.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,4,388,2.0,6.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,4,389,14.0,9.0,yes,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,4,390,4.0,6.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,4,398,7.0,-2.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,7.0
+252264,Jack Busst,Jack,Busst,4,400,15.0,0.0,no,Jérémy,Doku,Doku,3,15,benched,Jérémy Doku,7.4
+252349,Blaine,Blaine,Guiney,4,427,6.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252264,Jack Busst,Jack,Busst,4,447,3.0,2.0,yes,Sven,Botman,Botman,2,17,played,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,4,467,12.0,3.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,4,469,3.0,2.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,4,480,5.0,8.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.9
+252349,Blaine,Blaine,Guiney,4,496,12.0,7.0,yes,Antonín,Kinský,Kinsky,1,19,benched,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,4,499,13.0,0.0,no,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.5
+252349,Blaine,Blaine,Guiney,4,504,5.0,6.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.0
+252264,Jack Busst,Jack,Busst,4,526,9.0,2.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.9
+252264,Jack Busst,Jack,Busst,4,566,1.0,1.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,4,582,14.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.5
+252259,Brumtown bandits,louis,Doherty,4,595,6.0,0.0,yes,Amar,Dedic,Dedić,2,17,played,Zavier Gozo,5.0
+252349,Blaine,Blaine,Guiney,5,5,3.0,0.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,5,12,6.0,2.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,5,13,7.0,1.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,5,15,7.0,2.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.8
+252259,Brumtown bandits,louis,Doherty,5,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.2
+252259,Brumtown bandits,louis,Doherty,5,53,8.0,13.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,5.9
+252349,Blaine,Blaine,Guiney,5,57,12.0,2.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,5,61,4.0,2.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.5
+252349,Blaine,Blaine,Guiney,5,94,9.0,9.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.1
+252259,Brumtown bandits,louis,Doherty,5,115,5.0,6.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,4.9
+252264,Jack Busst,Jack,Busst,5,127,8.0,8.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,5,155,7.0,7.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252259,Brumtown bandits,louis,Doherty,5,162,15.0,0.0,no,Andrey,Nascimento dos Santos,Andrey Santos,3,16,benched,Andrey Nascimento dos Santos,4.8
+252349,Blaine,Blaine,Guiney,5,165,13.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,benched,João Pedro Junqueira de Jesus,7.8
+252264,Jack Busst,Jack,Busst,5,166,11.0,6.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.5
+252259,Brumtown bandits,louis,Doherty,5,198,12.0,0.0,no,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,5.0
+252264,Jack Busst,Jack,Busst,5,204,2.0,7.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,5,208,10.0,1.0,yes,Ismaïla,Sarr,Sarr,3,8,played,Ismaïla Sarr,6.2
+252259,Brumtown bandits,louis,Doherty,5,211,9.0,2.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,5,222,11.0,2.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,5,224,14.0,1.0,yes,Eddie,Nketiah,Nketiah,4,8,benched,Eddie Nketiah,5.5
+252349,Blaine,Blaine,Guiney,5,237,8.0,5.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.9
+252264,Jack Busst,Jack,Busst,5,249,10.0,6.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.6
+252349,Blaine,Blaine,Guiney,5,332,5.0,8.0,yes,James,Justin,Justin,2,13,played,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,5,347,10.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,played,Lukas Nmecha,5.4
+252349,Blaine,Blaine,Guiney,5,356,2.0,8.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,5,362,3.0,6.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252259,Brumtown bandits,louis,Doherty,5,384,1.0,2.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,5,388,2.0,4.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,5,389,5.0,1.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,5,390,4.0,1.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,5,398,14.0,0.0,no,Phil,Foden,Foden,3,15,benched,Phil Foden,6.9
+252264,Jack Busst,Jack,Busst,5,400,15.0,1.0,yes,Jérémy,Doku,Doku,3,15,benched,Jérémy Doku,7.4
+252349,Blaine,Blaine,Guiney,5,427,6.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252264,Jack Busst,Jack,Busst,5,447,4.0,4.0,yes,Sven,Botman,Botman,2,17,played,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,5,467,12.0,2.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,5,469,3.0,2.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,5,480,6.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,8.0
+252349,Blaine,Blaine,Guiney,5,496,1.0,2.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,5,499,13.0,1.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.4
+252349,Blaine,Blaine,Guiney,5,504,15.0,8.0,yes,Luka,Vušković,Vuskovic,2,5,benched,Luka Vušković,5.0
+252264,Jack Busst,Jack,Busst,5,526,9.0,2.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,5,566,1.0,3.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,5,582,14.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252259,Brumtown bandits,louis,Doherty,5,595,13.0,0.0,no,Amar,Dedic,Dedić,2,17,benched,Zavier Gozo,5.0
+252349,Blaine,Blaine,Guiney,6,5,3.0,1.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252259,Brumtown bandits,louis,Doherty,6,12,7.0,2.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.6
+252264,Jack Busst,Jack,Busst,6,13,7.0,7.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,6,15,7.0,1.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.8
+252259,Brumtown bandits,louis,Doherty,6,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.1
+252259,Brumtown bandits,louis,Doherty,6,45,9.0,10.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.4
+252259,Brumtown bandits,louis,Doherty,6,53,6.0,5.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,5.9
+252349,Blaine,Blaine,Guiney,6,57,12.0,0.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,6,61,3.0,-1.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252349,Blaine,Blaine,Guiney,6,94,8.0,1.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.2
+252259,Brumtown bandits,louis,Doherty,6,115,5.0,15.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.0
+252264,Jack Busst,Jack,Busst,6,127,8.0,5.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,6,155,8.0,3.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,6,165,11.0,12.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.7
+252264,Jack Busst,Jack,Busst,6,166,11.0,9.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.5
+252259,Brumtown bandits,louis,Doherty,6,198,12.0,0.0,no,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,6,204,2.0,4.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,6,208,9.0,1.0,yes,Ismaïla,Sarr,Sarr,3,8,played,Ismaïla Sarr,6.2
+252259,Brumtown bandits,louis,Doherty,6,211,10.0,9.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,6,222,10.0,5.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,6,224,14.0,1.0,yes,Eddie,Nketiah,Nketiah,4,8,benched,Eddie Nketiah,5.5
+252349,Blaine,Blaine,Guiney,6,237,13.0,1.0,yes,Iliman,Ndiaye,Ndiaye,3,15,benched,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,6,249,10.0,6.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252349,Blaine,Blaine,Guiney,6,332,15.0,6.0,yes,James,Justin,Justin,2,13,benched,James Justin,4.5
+252259,Brumtown bandits,louis,Doherty,6,347,14.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.4
+252349,Blaine,Blaine,Guiney,6,356,2.0,0.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,6,362,3.0,3.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252259,Brumtown bandits,louis,Doherty,6,384,1.0,9.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,6,388,2.0,6.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,6,389,13.0,6.0,yes,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,6,390,4.0,6.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,6,398,15.0,0.0,no,Phil,Foden,Foden,3,15,benched,Phil Foden,6.9
+252264,Jack Busst,Jack,Busst,6,400,5.0,12.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.4
+252349,Blaine,Blaine,Guiney,6,427,6.0,8.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252264,Jack Busst,Jack,Busst,6,447,4.0,8.0,yes,Sven,Botman,Botman,2,17,played,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,6,467,12.0,2.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,6,469,13.0,1.0,yes,Neco,Williams,N.Williams,2,18,benched,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,6,480,6.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,8.0
+252349,Blaine,Blaine,Guiney,6,496,1.0,3.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,6,499,14.0,0.0,no,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.4
+252349,Blaine,Blaine,Guiney,6,504,5.0,8.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.0
+252264,Jack Busst,Jack,Busst,6,526,9.0,7.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,6,566,1.0,0.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,6,582,15.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252259,Brumtown bandits,louis,Doherty,6,595,4.0,0.0,yes,Amar,Dedic,Dedić,2,17,played,Zavier Gozo,4.9
+252349,Blaine,Blaine,Guiney,7,5,3.0,1.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,7,6,13.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,7,12,6.0,3.0,yes,Bukayo,Saka,Saka,3,1,played,Bukayo Saka,9.6
+252264,Jack Busst,Jack,Busst,7,13,6.0,9.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.3
+252349,Blaine,Blaine,Guiney,7,15,7.0,3.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.8
+252259,Brumtown bandits,louis,Doherty,7,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.1
+252259,Brumtown bandits,louis,Doherty,7,45,8.0,1.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.4
+252259,Brumtown bandits,louis,Doherty,7,53,10.0,11.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,5.9
+252349,Blaine,Blaine,Guiney,7,57,12.0,6.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,7,61,3.0,6.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252349,Blaine,Blaine,Guiney,7,94,9.0,0.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.2
+252259,Brumtown bandits,louis,Doherty,7,115,4.0,6.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.2
+252264,Jack Busst,Jack,Busst,7,127,8.0,8.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,7,155,7.0,1.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,7,165,11.0,2.0,yes,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.8
+252264,Jack Busst,Jack,Busst,7,166,10.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.6
+252259,Brumtown bandits,louis,Doherty,7,198,12.0,0.0,no,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,7,204,3.0,0.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,7,208,14.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,benched,Ismaïla Sarr,6.2
+252259,Brumtown bandits,louis,Doherty,7,211,9.0,2.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,7,222,10.0,2.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,7,224,15.0,1.0,yes,Eddie,Nketiah,Nketiah,4,8,benched,Eddie Nketiah,5.5
+252349,Blaine,Blaine,Guiney,7,237,8.0,5.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,7,249,11.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,7,347,14.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.4
+252349,Blaine,Blaine,Guiney,7,356,2.0,4.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,7,362,4.0,3.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.0
+252259,Brumtown bandits,louis,Doherty,7,384,1.0,1.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,7,388,2.0,1.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,7,389,2.0,2.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,7,390,4.0,1.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,7,398,14.0,9.0,yes,Phil,Foden,Foden,3,15,benched,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,7,400,7.0,6.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.4
+252349,Blaine,Blaine,Guiney,7,427,6.0,8.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.8
+252264,Jack Busst,Jack,Busst,7,447,5.0,3.0,yes,Sven,Botman,Botman,2,17,played,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,7,467,12.0,2.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,7,469,5.0,3.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,7,480,13.0,0.0,no,Morgan,Gibbs-White,Gibbs-White,3,18,benched,Morgan Gibbs-White,8.0
+252349,Blaine,Blaine,Guiney,7,496,1.0,2.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,7,499,15.0,0.0,no,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,7,504,5.0,11.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.1
+252264,Jack Busst,Jack,Busst,7,526,9.0,4.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,7,566,1.0,2.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,7,582,15.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252259,Brumtown bandits,louis,Doherty,7,595,13.0,0.0,no,Amar,Dedic,Dedić,2,17,benched,Zavier Gozo,4.9
+252349,Blaine,Blaine,Guiney,8,5,15.0,0.0,no,Jurriën,Timber,J.Timber,2,1,benched,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,8,6,13.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,8,12,13.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.6
+252264,Jack Busst,Jack,Busst,8,13,6.0,3.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.3
+252349,Blaine,Blaine,Guiney,8,15,6.0,3.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.8
+252259,Brumtown bandits,louis,Doherty,8,25,11.0,5.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252259,Brumtown bandits,louis,Doherty,8,45,8.0,6.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.4
+252259,Brumtown bandits,louis,Doherty,8,53,10.0,1.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.0
+252349,Blaine,Blaine,Guiney,8,57,1.0,7.0,yes,Đorđe,Petrović,Petrović,1,3,played,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,8,61,3.0,10.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252349,Blaine,Blaine,Guiney,8,94,8.0,2.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.2
+252259,Brumtown bandits,louis,Doherty,8,115,4.0,1.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.3
+252264,Jack Busst,Jack,Busst,8,127,9.0,2.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,8,155,7.0,2.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,8,165,11.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.9
+252264,Jack Busst,Jack,Busst,8,166,11.0,13.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.6
+252259,Brumtown bandits,louis,Doherty,8,198,12.0,0.0,no,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,8,204,3.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,8,208,9.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,played,Ismaïla Sarr,6.2
+252259,Brumtown bandits,louis,Doherty,8,211,9.0,1.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,8,222,14.0,0.0,no,Jørgen,Strand Larsen,Strand Larsen,4,8,benched,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,8,224,10.0,1.0,yes,Eddie,Nketiah,Nketiah,4,8,played,Eddie Nketiah,5.4
+252349,Blaine,Blaine,Guiney,8,237,7.0,5.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,8,249,14.0,2.0,yes,Thierno,Barry,Barry,4,9,benched,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,8,347,14.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.3
+252349,Blaine,Blaine,Guiney,8,356,2.0,9.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,8,362,4.0,8.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.1
+252259,Brumtown bandits,louis,Doherty,8,384,1.0,1.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,8,388,2.0,0.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,8,389,13.0,0.0,no,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,8,390,3.0,1.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,8,398,8.0,1.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,8,400,7.0,2.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,8,427,5.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252264,Jack Busst,Jack,Busst,8,447,15.0,0.0,no,Sven,Botman,Botman,2,17,benched,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,8,467,1.0,2.0,yes,Matz,Sels,Sels,1,18,played,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,8,469,6.0,8.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,8,480,5.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.9
+252349,Blaine,Blaine,Guiney,8,496,12.0,9.0,yes,Antonín,Kinský,Kinsky,1,19,benched,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,8,499,2.0,1.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,played,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,8,504,4.0,1.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.1
+252264,Jack Busst,Jack,Busst,8,526,10.0,1.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,8,566,12.0,8.0,yes,Lukás,Hornícek,Horníček,1,17,benched,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,8,582,15.0,0.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252259,Brumtown bandits,louis,Doherty,8,595,5.0,11.0,yes,Amar,Dedic,Dedić,2,17,played,Zavier Gozo,4.9
+252349,Blaine,Blaine,Guiney,9,5,3.0,5.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,9,6,13.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,9,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,9,13,7.0,8.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,9,15,7.0,3.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,9,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252259,Brumtown bandits,louis,Doherty,9,45,7.0,0.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.4
+252259,Brumtown bandits,louis,Doherty,9,53,9.0,7.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.1
+252349,Blaine,Blaine,Guiney,9,57,12.0,6.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,9,61,3.0,6.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252349,Blaine,Blaine,Guiney,9,94,9.0,3.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.2
+252259,Brumtown bandits,louis,Doherty,9,115,4.0,9.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.3
+252264,Jack Busst,Jack,Busst,9,127,13.0,3.0,yes,Diego,Gómez Amarilla,Gomez,3,5,benched,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,9,155,6.0,2.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,9,165,11.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.8
+252264,Jack Busst,Jack,Busst,9,166,11.0,9.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,6.9
+252259,Brumtown bandits,louis,Doherty,9,198,12.0,3.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,9,204,14.0,3.0,yes,Tyrick,Mitchell,Mitchell,2,8,benched,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,9,208,15.0,0.0,no,Ismaïla,Sarr,Sarr,3,8,benched,Ismaïla Sarr,6.2
+252259,Brumtown bandits,louis,Doherty,9,211,8.0,1.0,yes,Yéremy,Pino Santos,Yeremy,3,8,played,Yéremy Pino Santos,5.5
+252349,Blaine,Blaine,Guiney,9,222,14.0,0.0,no,Jørgen,Strand Larsen,Strand Larsen,4,8,benched,Jørgen Strand Larsen,6.0
+252349,Blaine,Blaine,Guiney,9,224,10.0,1.0,yes,Eddie,Nketiah,Nketiah,4,8,played,Eddie Nketiah,5.4
+252349,Blaine,Blaine,Guiney,9,237,8.0,2.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,9,249,9.0,9.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.6
+252259,Brumtown bandits,louis,Doherty,9,347,10.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,played,Lukas Nmecha,5.3
+252349,Blaine,Blaine,Guiney,9,356,2.0,1.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,9,362,4.0,2.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.1
+252259,Brumtown bandits,louis,Doherty,9,384,1.0,2.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,9,388,14.0,0.0,no,Marc,Guéhi,Guéhi,2,15,benched,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,9,389,2.0,2.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,9,390,4.0,2.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,9,398,6.0,1.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,9,400,5.0,2.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,9,427,6.0,1.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252264,Jack Busst,Jack,Busst,9,447,15.0,0.0,no,Sven,Botman,Botman,2,17,benched,Sven Botman,5.0
+252264,Jack Busst,Jack,Busst,9,467,12.0,1.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,9,469,2.0,1.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,5.0
+252264,Jack Busst,Jack,Busst,9,480,8.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.9
+252349,Blaine,Blaine,Guiney,9,496,1.0,6.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.4
+252264,Jack Busst,Jack,Busst,9,499,3.0,1.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,played,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,9,504,5.0,6.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.2
+252264,Jack Busst,Jack,Busst,9,526,10.0,2.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,9,566,1.0,3.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.0
+252259,Brumtown bandits,louis,Doherty,9,582,13.0,0.0,no,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252259,Brumtown bandits,louis,Doherty,9,595,5.0,2.0,yes,Amar,Dedic,Dedić,2,17,played,Zavier Gozo,4.9
+252349,Blaine,Blaine,Guiney,10,5,3.0,6.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,10,6,14.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,10,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.5
+252264,Jack Busst,Jack,Busst,10,13,6.0,3.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,10,15,7.0,11.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,10,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252264,Jack Busst,Jack,Busst,10,36,3.0,0.0,yes,Ian,Maatsen,Maatsen,2,2,played,Ian Maatsen,4.4
+252259,Brumtown bandits,louis,Doherty,10,45,9.0,10.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.4
+252259,Brumtown bandits,louis,Doherty,10,53,7.0,2.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.2
+252349,Blaine,Blaine,Guiney,10,57,1.0,2.0,yes,Đorđe,Petrović,Petrović,1,3,played,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,10,61,3.0,2.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252259,Brumtown bandits,louis,Doherty,10,64,4.0,1.0,yes,Adam,Smith,Smith,2,3,played,Adam Smith,4.5
+252349,Blaine,Blaine,Guiney,10,94,9.0,1.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.2
+252259,Brumtown bandits,louis,Doherty,10,115,5.0,6.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.4
+252264,Jack Busst,Jack,Busst,10,127,7.0,9.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.0
+252259,Brumtown bandits,louis,Doherty,10,129,10.0,3.0,yes,Yasin,Ayari,Ayari,3,5,played,Yasin Ayari,5.4
+252259,Brumtown bandits,louis,Doherty,10,155,8.0,2.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,10,165,13.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,benched,João Pedro Junqueira de Jesus,7.7
+252264,Jack Busst,Jack,Busst,10,166,11.0,11.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,7.0
+252259,Brumtown bandits,louis,Doherty,10,198,12.0,2.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,10,204,15.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,benched,Tyrick Mitchell,4.5
+252349,Blaine,Blaine,Guiney,10,222,11.0,2.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,5.9
+252349,Blaine,Blaine,Guiney,10,237,8.0,2.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,10,249,10.0,16.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.6
+252259,Brumtown bandits,louis,Doherty,10,347,14.0,2.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.3
+252349,Blaine,Blaine,Guiney,10,356,2.0,4.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,10,362,4.0,4.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.1
+252349,Blaine,Blaine,Guiney,10,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252259,Brumtown bandits,louis,Doherty,10,384,1.0,1.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.5
+252259,Brumtown bandits,louis,Doherty,10,388,2.0,0.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,6.0
+252264,Jack Busst,Jack,Busst,10,389,2.0,1.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,10,390,4.0,1.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,10,398,13.0,1.0,yes,Phil,Foden,Foden,3,15,benched,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,10,400,5.0,2.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,10,427,6.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.9
+252349,Blaine,Blaine,Guiney,10,455,10.0,1.0,yes,Sandro,Tonali,Tonali,3,19,played,Sandro Tonali,5.3
+252264,Jack Busst,Jack,Busst,10,467,12.0,2.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,10,469,6.0,2.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,4.9
+252264,Jack Busst,Jack,Busst,10,480,8.0,5.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.8
+252349,Blaine,Blaine,Guiney,10,496,12.0,2.0,yes,Antonín,Kinský,Kinsky,1,19,benched,Antonín Kinský,4.4
+252264,Jack Busst,Jack,Busst,10,499,14.0,5.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,10,504,5.0,12.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.2
+252264,Jack Busst,Jack,Busst,10,526,9.0,1.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,10,566,1.0,3.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.1
+252259,Brumtown bandits,louis,Doherty,10,582,13.0,1.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.4
+252349,Blaine,Blaine,Guiney,11,5,3.0,1.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,11,6,14.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,11,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.4
+252264,Jack Busst,Jack,Busst,11,13,6.0,3.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,11,15,7.0,5.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,11,25,11.0,0.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252264,Jack Busst,Jack,Busst,11,36,3.0,5.0,yes,Ian,Maatsen,Maatsen,2,2,played,Ian Maatsen,4.4
+252259,Brumtown bandits,louis,Doherty,11,45,9.0,1.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.5
+252259,Brumtown bandits,louis,Doherty,11,53,7.0,1.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.2
+252349,Blaine,Blaine,Guiney,11,57,12.0,6.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,11,61,3.0,6.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252259,Brumtown bandits,louis,Doherty,11,64,4.0,6.0,yes,Adam,Smith,Smith,2,3,played,Adam Smith,4.5
+252349,Blaine,Blaine,Guiney,11,94,9.0,1.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.1
+252259,Brumtown bandits,louis,Doherty,11,115,5.0,1.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.5
+252264,Jack Busst,Jack,Busst,11,127,7.0,3.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.1
+252259,Brumtown bandits,louis,Doherty,11,129,10.0,3.0,yes,Yasin,Ayari,Ayari,3,5,played,Yasin Ayari,5.5
+252259,Brumtown bandits,louis,Doherty,11,155,8.0,1.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,11,165,11.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.6
+252264,Jack Busst,Jack,Busst,11,166,11.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,7.2
+252259,Brumtown bandits,louis,Doherty,11,198,12.0,2.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,11,204,2.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.4
+252349,Blaine,Blaine,Guiney,11,222,10.0,10.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,5.9
+252349,Blaine,Blaine,Guiney,11,237,8.0,2.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.8
+252264,Jack Busst,Jack,Busst,11,249,10.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,11,347,14.0,0.0,no,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.3
+252349,Blaine,Blaine,Guiney,11,356,2.0,6.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,11,362,4.0,6.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.1
+252349,Blaine,Blaine,Guiney,11,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252259,Brumtown bandits,louis,Doherty,11,384,1.0,2.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.4
+252259,Brumtown bandits,louis,Doherty,11,388,2.0,2.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,5.9
+252264,Jack Busst,Jack,Busst,11,389,15.0,0.0,no,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,11,390,4.0,2.0,yes,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,played,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,11,398,13.0,2.0,yes,Phil,Foden,Foden,3,15,benched,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,11,400,5.0,2.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,11,427,6.0,1.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.8
+252349,Blaine,Blaine,Guiney,11,455,13.0,0.0,no,Sandro,Tonali,Tonali,3,19,benched,Sandro Tonali,5.3
+252264,Jack Busst,Jack,Busst,11,467,1.0,2.0,yes,Matz,Sels,Sels,1,18,played,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,11,469,6.0,1.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,4.9
+252264,Jack Busst,Jack,Busst,11,480,8.0,2.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.8
+252349,Blaine,Blaine,Guiney,11,496,1.0,7.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.4
+252264,Jack Busst,Jack,Busst,11,499,14.0,11.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,11,504,5.0,0.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.3
+252264,Jack Busst,Jack,Busst,11,526,9.0,7.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,11,566,12.0,1.0,yes,Lukás,Hornícek,Horníček,1,17,benched,António João Pereira de Albuquerque Tavares da Silva,5.1
+252259,Brumtown bandits,louis,Doherty,11,582,13.0,1.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.3
+252349,Blaine,Blaine,Guiney,12,5,3.0,6.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,12,6,14.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,12,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.4
+252264,Jack Busst,Jack,Busst,12,13,14.0,0.0,no,Declan,Rice,Rice,3,1,benched,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,12,14,5.0,4.0,yes,Eberechi,Eze,Eze,3,1,played,Eberechi Eze,6.2
+252349,Blaine,Blaine,Guiney,12,15,7.0,1.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,12,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252264,Jack Busst,Jack,Busst,12,36,2.0,1.0,yes,Ian,Maatsen,Maatsen,2,2,played,Ian Maatsen,4.4
+252259,Brumtown bandits,louis,Doherty,12,45,9.0,1.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.5
+252259,Brumtown bandits,louis,Doherty,12,53,7.0,9.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.2
+252349,Blaine,Blaine,Guiney,12,57,12.0,2.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,12,61,3.0,1.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252259,Brumtown bandits,louis,Doherty,12,64,4.0,2.0,yes,Adam,Smith,Smith,2,3,played,Adam Smith,4.5
+252349,Blaine,Blaine,Guiney,12,94,9.0,6.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.1
+252259,Brumtown bandits,louis,Doherty,12,115,5.0,2.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.6
+252264,Jack Busst,Jack,Busst,12,127,8.0,2.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.1
+252259,Brumtown bandits,louis,Doherty,12,129,10.0,2.0,yes,Yasin,Ayari,Ayari,3,5,played,Yasin Ayari,5.5
+252259,Brumtown bandits,louis,Doherty,12,155,8.0,6.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.9
+252349,Blaine,Blaine,Guiney,12,165,10.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,played,João Pedro Junqueira de Jesus,7.6
+252264,Jack Busst,Jack,Busst,12,166,10.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,7.3
+252259,Brumtown bandits,louis,Doherty,12,198,12.0,1.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,12,204,3.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.4
+252349,Blaine,Blaine,Guiney,12,222,11.0,6.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,5.9
+252349,Blaine,Blaine,Guiney,12,237,8.0,1.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.7
+252264,Jack Busst,Jack,Busst,12,249,11.0,2.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,12,347,14.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.2
+252349,Blaine,Blaine,Guiney,12,356,2.0,4.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,12,362,4.0,4.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.1
+252349,Blaine,Blaine,Guiney,12,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252259,Brumtown bandits,louis,Doherty,12,384,1.0,1.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.4
+252259,Brumtown bandits,louis,Doherty,12,388,2.0,2.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,5.9
+252264,Jack Busst,Jack,Busst,12,389,15.0,1.0,yes,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,12,390,13.0,0.0,no,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,benched,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,12,398,6.0,1.0,yes,Phil,Foden,Foden,3,15,played,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,12,400,7.0,2.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,12,427,6.0,1.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.8
+252264,Jack Busst,Jack,Busst,12,467,12.0,1.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,12,469,6.0,1.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,4.8
+252264,Jack Busst,Jack,Busst,12,480,5.0,13.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.8
+252349,Blaine,Blaine,Guiney,12,496,1.0,6.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,12,499,13.0,0.0,no,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,12,504,4.0,1.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.3
+252264,Jack Busst,Jack,Busst,12,526,9.0,2.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,12,566,1.0,11.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.1
+252259,Brumtown bandits,louis,Doherty,12,582,13.0,1.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.3
+252349,Blaine,Blaine,Guiney,13,5,3.0,1.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,13,6,5.0,3.0,yes,William,Saliba,Saliba,2,1,played,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,13,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.4
+252264,Jack Busst,Jack,Busst,13,13,7.0,1.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.5
+252349,Blaine,Blaine,Guiney,13,14,6.0,8.0,yes,Eberechi,Eze,Eze,3,1,played,Eberechi Eze,6.2
+252349,Blaine,Blaine,Guiney,13,15,8.0,2.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.7
+252259,Brumtown bandits,louis,Doherty,13,25,11.0,2.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252264,Jack Busst,Jack,Busst,13,36,3.0,2.0,yes,Ian,Maatsen,Maatsen,2,2,played,Ian Maatsen,4.4
+252259,Brumtown bandits,louis,Doherty,13,45,9.0,2.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.5
+252259,Brumtown bandits,louis,Doherty,13,53,7.0,2.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.2
+252349,Blaine,Blaine,Guiney,13,57,12.0,7.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,13,61,3.0,5.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252259,Brumtown bandits,louis,Doherty,13,64,4.0,6.0,yes,Adam,Smith,Smith,2,3,played,Adam Smith,4.5
+252349,Blaine,Blaine,Guiney,13,94,10.0,2.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,6.0
+252259,Brumtown bandits,louis,Doherty,13,115,5.0,5.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.6
+252264,Jack Busst,Jack,Busst,13,127,9.0,3.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.1
+252259,Brumtown bandits,louis,Doherty,13,129,10.0,1.0,yes,Yasin,Ayari,Ayari,3,5,played,Yasin Ayari,5.5
+252259,Brumtown bandits,louis,Doherty,13,155,8.0,11.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.8
+252349,Blaine,Blaine,Guiney,13,165,14.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,benched,João Pedro Junqueira de Jesus,7.5
+252264,Jack Busst,Jack,Busst,13,166,10.0,2.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,7.3
+252259,Brumtown bandits,louis,Doherty,13,198,12.0,3.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252264,Jack Busst,Jack,Busst,13,204,5.0,1.0,yes,Tyrick,Mitchell,Mitchell,2,8,played,Tyrick Mitchell,4.4
+252349,Blaine,Blaine,Guiney,13,222,11.0,0.0,yes,Jørgen,Strand Larsen,Strand Larsen,4,8,played,Jørgen Strand Larsen,5.9
+252349,Blaine,Blaine,Guiney,13,237,9.0,6.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.7
+252264,Jack Busst,Jack,Busst,13,249,11.0,5.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,13,347,14.0,1.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.2
+252349,Blaine,Blaine,Guiney,13,356,2.0,2.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.4
+252264,Jack Busst,Jack,Busst,13,362,4.0,4.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.2
+252349,Blaine,Blaine,Guiney,13,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252259,Brumtown bandits,louis,Doherty,13,384,1.0,6.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.4
+252259,Brumtown bandits,louis,Doherty,13,388,2.0,9.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,5.9
+252264,Jack Busst,Jack,Busst,13,389,15.0,9.0,yes,Matheus,Nunes,Matheus N.,2,15,benched,Matheus Nunes,5.9
+252349,Blaine,Blaine,Guiney,13,390,13.0,0.0,no,Rúben,dos Santos Gato Alves Dias,Rúben,2,15,benched,Rúben dos Santos Gato Alves Dias,5.5
+252264,Jack Busst,Jack,Busst,13,398,14.0,0.0,no,Phil,Foden,Foden,3,15,benched,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,13,400,8.0,6.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,13,427,7.0,4.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.7
+252264,Jack Busst,Jack,Busst,13,467,12.0,3.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,5.0
+252259,Brumtown bandits,louis,Doherty,13,469,6.0,2.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,4.8
+252264,Jack Busst,Jack,Busst,13,480,6.0,8.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.8
+252349,Blaine,Blaine,Guiney,13,496,1.0,3.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,13,499,2.0,1.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,played,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,13,504,4.0,5.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.4
+252264,Jack Busst,Jack,Busst,13,526,13.0,0.0,no,Dominic,Solanke-Mitchell,Solanke,4,19,benched,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,13,566,1.0,2.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.1
+252259,Brumtown bandits,louis,Doherty,13,582,13.0,7.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.3
+252349,Blaine,Blaine,Guiney,14,5,3.0,2.0,yes,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,14,6,13.0,0.0,no,William,Saliba,Saliba,2,1,benched,William Saliba,5.9
+252259,Brumtown bandits,louis,Doherty,14,12,15.0,0.0,no,Bukayo,Saka,Saka,3,1,benched,Bukayo Saka,9.4
+252264,Jack Busst,Jack,Busst,14,13,6.0,7.0,yes,Declan,Rice,Rice,3,1,played,Declan Rice,7.4
+252349,Blaine,Blaine,Guiney,14,14,9.0,2.0,yes,Eberechi,Eze,Eze,3,1,played,Eberechi Eze,6.2
+252349,Blaine,Blaine,Guiney,14,15,7.0,2.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.6
+252259,Brumtown bandits,louis,Doherty,14,25,11.0,1.0,yes,Viktor,Gyökeres,Gyökeres,4,1,played,Viktor Gyökeres,7.0
+252264,Jack Busst,Jack,Busst,14,36,2.0,0.0,yes,Ian,Maatsen,Maatsen,2,2,played,Ian Maatsen,4.4
+252259,Brumtown bandits,louis,Doherty,14,45,9.0,2.0,yes,John,McGinn,McGinn,3,2,played,John McGinn,5.5
+252259,Brumtown bandits,louis,Doherty,14,53,7.0,1.0,yes,Johan,Manzambi,Manzambi,3,2,played,Johan Manzambi,6.3
+252349,Blaine,Blaine,Guiney,14,57,1.0,1.0,yes,Đorđe,Petrović,Petrović,1,3,played,Đorđe Petrović,4.5
+252259,Brumtown bandits,louis,Doherty,14,61,3.0,1.0,yes,Adrien,Truffert,Truffert,2,3,played,Adrien Truffert,5.4
+252259,Brumtown bandits,louis,Doherty,14,64,4.0,1.0,yes,Adam,Smith,Smith,2,3,played,Adam Smith,4.5
+252349,Blaine,Blaine,Guiney,14,94,10.0,1.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,5.9
+252259,Brumtown bandits,louis,Doherty,14,115,5.0,6.0,yes,Maxim,De Cuyper,De Cuyper,2,5,played,Maxim De Cuyper,5.6
+252264,Jack Busst,Jack,Busst,14,127,7.0,3.0,yes,Diego,Gómez Amarilla,Gomez,3,5,played,Diego Gómez Amarilla,5.1
+252259,Brumtown bandits,louis,Doherty,14,129,10.0,3.0,yes,Yasin,Ayari,Ayari,3,5,played,Yasin Ayari,5.4
+252259,Brumtown bandits,louis,Doherty,14,155,8.0,3.0,yes,Enzo,Fernández,Enzo,3,15,played,Enzo Fernández,6.8
+252349,Blaine,Blaine,Guiney,14,165,14.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,benched,João Pedro Junqueira de Jesus,7.5
+252264,Jack Busst,Jack,Busst,14,166,11.0,1.0,yes,Nicolas,Jackson,N.Jackson,4,2,played,Nicolas Jackson,7.2
+252349,Blaine,Blaine,Guiney,14,194,11.0,2.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
+252259,Brumtown bandits,louis,Doherty,14,198,12.0,2.0,yes,Dean,Henderson,Henderson,1,8,benched,Dean Henderson,4.9
+252349,Blaine,Blaine,Guiney,14,201,4.0,6.0,yes,Daniel,Muñoz Mejía,Muñoz,2,18,played,Daniel Muñoz Mejía,5.2
+252264,Jack Busst,Jack,Busst,14,204,15.0,0.0,no,Tyrick,Mitchell,Mitchell,2,8,benched,Tyrick Mitchell,4.3
+252349,Blaine,Blaine,Guiney,14,237,8.0,1.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.7
+252264,Jack Busst,Jack,Busst,14,249,9.0,8.0,yes,Thierno,Barry,Barry,4,9,played,Thierno Barry,5.7
+252259,Brumtown bandits,louis,Doherty,14,347,14.0,4.0,yes,Lukas,Nmecha,Nmecha,4,13,benched,Lukas Nmecha,5.2
+252349,Blaine,Blaine,Guiney,14,356,2.0,1.0,yes,Virgil,van Dijk,Virgil,2,14,played,Virgil van Dijk,6.5
+252264,Jack Busst,Jack,Busst,14,362,3.0,1.0,yes,Jeremy,Jacquet,Jacquet,2,14,played,Jeremy Jacquet,5.2
+252349,Blaine,Blaine,Guiney,14,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252259,Brumtown bandits,louis,Doherty,14,384,1.0,3.0,yes,Gianluigi,Donnarumma,Donnarumma,1,15,played,Gianluigi Donnarumma,5.4
+252259,Brumtown bandits,louis,Doherty,14,388,2.0,2.0,yes,Marc,Guéhi,Guéhi,2,15,played,Marc Guéhi,5.9
+252264,Jack Busst,Jack,Busst,14,389,4.0,2.0,yes,Matheus,Nunes,Matheus N.,2,15,played,Matheus Nunes,5.9
+252264,Jack Busst,Jack,Busst,14,398,14.0,1.0,yes,Phil,Foden,Foden,3,15,benched,Phil Foden,6.8
+252264,Jack Busst,Jack,Busst,14,400,5.0,1.0,yes,Jérémy,Doku,Doku,3,15,played,Jérémy Doku,7.5
+252349,Blaine,Blaine,Guiney,14,427,6.0,2.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.7
+252264,Jack Busst,Jack,Busst,14,467,12.0,6.0,yes,Matz,Sels,Sels,1,18,benched,Matz Sels,4.9
+252259,Brumtown bandits,louis,Doherty,14,469,6.0,6.0,yes,Neco,Williams,N.Williams,2,18,played,Neco Williams,4.8
+252264,Jack Busst,Jack,Busst,14,480,8.0,3.0,yes,Morgan,Gibbs-White,Gibbs-White,3,18,played,Morgan Gibbs-White,7.9
+252349,Blaine,Blaine,Guiney,14,496,12.0,3.0,yes,Antonín,Kinský,Kinsky,1,19,benched,Antonín Kinský,4.5
+252264,Jack Busst,Jack,Busst,14,499,13.0,2.0,yes,Pedro,Porro Sauceda,Pedro Porro,2,19,benched,Pedro Porro Sauceda,5.3
+252349,Blaine,Blaine,Guiney,14,504,5.0,9.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.4
+252264,Jack Busst,Jack,Busst,14,526,10.0,2.0,yes,Dominic,Solanke-Mitchell,Solanke,4,19,played,Dominic Solanke-Mitchell,5.8
+252264,Jack Busst,Jack,Busst,14,566,1.0,2.0,yes,Lukás,Hornícek,Horníček,1,17,played,António João Pereira de Albuquerque Tavares da Silva,5.2
+252259,Brumtown bandits,louis,Doherty,14,582,13.0,5.0,yes,Brian,Madjo,Madjo,4,2,benched,Brian Madjo,5.3
+252349,Blaine,Blaine,Guiney,15,5,2.0,0.0,no,Jurriën,Timber,J.Timber,2,1,played,Jurriën Timber,6.5
+252349,Blaine,Blaine,Guiney,15,6,3.0,2.0,yes,William,Saliba,Saliba,2,1,played,William Saliba,5.9
+252349,Blaine,Blaine,Guiney,15,14,9.0,1.0,yes,Eberechi,Eze,Eze,3,1,played,Eberechi Eze,6.2
+252349,Blaine,Blaine,Guiney,15,15,7.0,15.0,yes,Martin,Ødegaard,Ødegaard,3,1,played,Martin Ødegaard,6.6
+252349,Blaine,Blaine,Guiney,15,57,12.0,1.0,yes,Đorđe,Petrović,Petrović,1,3,benched,Đorđe Petrović,4.5
+252349,Blaine,Blaine,Guiney,15,94,10.0,0.0,yes,Kevin,Schade,Schade,3,4,played,Kevin Schade,5.9
+252349,Blaine,Blaine,Guiney,15,165,14.0,0.0,no,João Pedro,Junqueira de Jesus,João Pedro,4,6,benched,João Pedro Junqueira de Jesus,7.5
+252349,Blaine,Blaine,Guiney,15,194,11.0,2.0,yes,Brandon,Thomas-Asante,Thomas-Asante,4,7,played,Brandon Thomas-Asante,5.0
+252349,Blaine,Blaine,Guiney,15,201,5.0,1.0,yes,Daniel,Muñoz Mejía,Muñoz,2,18,played,Daniel Muñoz Mejía,5.2
+252349,Blaine,Blaine,Guiney,15,237,8.0,6.0,yes,Iliman,Ndiaye,Ndiaye,3,15,played,Iliman Ndiaye,5.6
+252349,Blaine,Blaine,Guiney,15,356,13.0,0.0,no,Virgil,van Dijk,Virgil,2,14,benched,Virgil van Dijk,6.5
+252349,Blaine,Blaine,Guiney,15,380,15.0,0.0,no,Hugo,Ekitiké,Ekitiké,4,14,benched,Hugo Ekitiké,7.4
+252349,Blaine,Blaine,Guiney,15,427,6.0,6.0,yes,Bryan,Mbeumo,Mbeumo,3,16,played,Bryan Mbeumo,7.6
+252349,Blaine,Blaine,Guiney,15,496,1.0,0.0,yes,Antonín,Kinský,Kinsky,1,19,played,Antonín Kinský,4.5
+252349,Blaine,Blaine,Guiney,15,504,4.0,4.0,yes,Luka,Vušković,Vuskovic,2,5,played,Luka Vušković,5.5
